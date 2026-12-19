@@ -1,20 +1,12 @@
 # BridgeLabz – Capgemini Training
 
-This repository contains my day-wise Python programming exercises and assignments completed during the BridgeLabz–Capgemini training program. Each day's work is organized in a separate directory.
+This repository contains my day-wise programming exercises and assignments completed during the BridgeLabz–Capgemini Java training program. Each day's work is organized in a separate directory. Day 1 exercises were implemented in Python; subsequent exercises are implemented in Java.
 
 ## Day 1 — Python Fundamentals and Problem Solving
 
 **Date:** 18 December 2026  
 **Exercises:** 4  
 **Source Code:** [day1](./day1/)
-
-### Topics Covered
-
-- Conditional statements and branching
-- Functions and arithmetic operations
-- Dictionaries and string parsing
-- Input validation and exception handling
-- Date and time calculations
 
 ### Programming Exercises
 
@@ -25,13 +17,17 @@ This repository contains my day-wise Python programming exercises and assignment
 | 3 | Next-Day Date Calculator | Determine the next calendar date using month lengths, leap-year logic and year rollover. | [q3.py](./day1/q3.py) |
 | 4 | Clock Hand Angle Calculator | Find the smaller angle between the hour and minute hands of an analog clock. | [q4.py](./day1/q4.py) |
 
-### How to Run
+## Day 2 — Java Fundamentals and Conditional Logic
 
-From the repository root, run the desired exercise using Python 3:
+**Date:** 19 December 2026  
+**Exercises:** 4  
+**Source Code:** [day2](./day2/)
 
-```bash
-python day1/q1.py
-python day1/q2.py
-python day1/q3.py
-python day1/q4.py
-```
+### Programming Exercises
+
+| No. | Exercise | Description | Source Code |
+| --- | --- | --- | --- |
+| 5 | Three-Factor Loan Approval Risk Tier Screener | Classify a hypothetical loan application using credit score, annual income and debt-to-income ratio. | [Three-Factor Loan Approval Risk Tier Screener.java](./day2/Three-Factor%20Loan%20Approval%20Risk%20Tier%20Screener.java) |
+| 6 | Quadratic Equation Roots Finder | Determine the nature and values of quadratic roots using the discriminant. | [Quadratic Equation Roots Nature and Value Finder.java](./day2/Quadratic%20Equation%20Roots%20Nature%20and%20Value%20Finder.java) |
+| 7 | Hotel Room Tariff Calculator | Compute hotel charges based on room type, peak season, weekend fees, breakfast and number of nights. | [Hotel Room Tariff.java](./day2/Hotel%20Room%20Tariff.java) |
+| 8 | Warehouse Rectangle Overlap Checker | Detect overlap between two axis-aligned rectangles and calculate their overlapping area. | [Warehouse Four-Corner Overlap Rectangle Checker.java](./day2/Warehouse%20Four-Corner%20Overlap%20Rectangle%20Checker.java) |
