@@ -31,3 +31,18 @@ This repository contains my day-wise programming exercises and assignments compl
 | 6 | Quadratic Equation Roots Finder | Determine the nature and values of quadratic roots using the discriminant. | [Quadratic Equation Roots Nature and Value Finder.java](./day2/Quadratic%20Equation%20Roots%20Nature%20and%20Value%20Finder.java) |
 | 7 | Hotel Room Tariff Calculator | Compute hotel charges based on room type, peak season, weekend fees, breakfast and number of nights. | [Hotel Room Tariff.java](./day2/Hotel%20Room%20Tariff.java) |
 | 8 | Warehouse Rectangle Overlap Checker | Detect overlap between two axis-aligned rectangles and calculate their overlapping area. | [Warehouse Four-Corner Overlap Rectangle Checker.java](./day2/Warehouse%20Four-Corner%20Overlap%20Rectangle%20Checker.java) |
+
+## Day 3 — Java Conditional Logic and Bitwise Operations
+
+**Date:** 21 December 2026  
+**Exercises:** 4  
+**Source Code:** [day3](./day3/)
+
+### Programming Exercises
+
+| No. | Exercise | Description | Source Code |
+| --- | --- | --- | --- |
+| 9 | Smart Thermostat Seasonal Energy Mode Selector | Select cooling, heating or fan mode based on season and indoor temperature. | [View Code](./day3/Smart%20Thermostat%20Seasonal%20Energy%20Mode%20Selector.java) |
+| 10 | Combined Access Rights Checker | Decode View, Edit and Delete permissions using bitwise flags. | [View Code](./day3/Combined%20Access%20Rights%20Checker.java) |
+| 11 | University Ending Score & Honors Standing Converter | Convert subject marks into a percentage, 10-point score and academic standing. | [View Code](./day3/University%20Ending%20Score%20%26%20Honors%20Standing%20Converter.java) |
+| 12 | Water Supply Meter Tiered Commercial Bill | Calculate progressive water usage charges with applicable rebates or high-usage levies. | [View Code](./day3/Water%20Supply%20Meter%20Tiered%20Commercial%20Bill.java) |
