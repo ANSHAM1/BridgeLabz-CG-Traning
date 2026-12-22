@@ -46,3 +46,18 @@ This repository contains my day-wise programming exercises and assignments compl
 | 10 | Combined Access Rights Checker | Decode View, Edit and Delete permissions using bitwise flags. | [View Code](./day3/Combined%20Access%20Rights%20Checker.java) |
 | 11 | University Ending Score & Honors Standing Converter | Convert subject marks into a percentage, 10-point score and academic standing. | [View Code](./day3/University%20Ending%20Score%20%26%20Honors%20Standing%20Converter.java) |
 | 12 | Water Supply Meter Tiered Commercial Bill | Calculate progressive water usage charges with applicable rebates or high-usage levies. | [View Code](./day3/Water%20Supply%20Meter%20Tiered%20Commercial%20Bill.java) |
+
+## Day 4 — Java Greedy Algorithms and Time Calculations
+
+**Date:** 22 December 2026  
+**Exercises:** 2  
+**Source Code:** [day4](./day4/)
+
+### Programming Exercises
+
+| No. | Exercise | Description | Source Code |
+| --- | --- | --- | --- |
+| 13 | Exact Change Coin & Note Minimum Breakdown | Calculate exact change using the minimum number of currency notes and coins through a greedy approach. | [View Code](./day4/Exact%20Change%20Coin%20%26%20Note%20Minimum%20Breakdown.java) |
+| 14 | Train Arrival 24-Hour Time Addition With Day Wrap | Calculate train arrival time by adding travel duration to departure time and handling day rollover. | [View Code](./day4/Train%20Arrival%2024-Hour%20Time%20Addition%20With%20Day%20Wrap.java) |
+
+**Additional exercises:** Completed on the EJET platform.
