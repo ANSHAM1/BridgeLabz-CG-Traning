@@ -61,3 +61,22 @@ This repository contains my day-wise programming exercises and assignments compl
 | 14 | Train Arrival 24-Hour Time Addition With Day Wrap | Calculate train arrival time by adding travel duration to departure time and handling day rollover. | [View Code](./day4/Train%20Arrival%2024-Hour%20Time%20Addition%20With%20Day%20Wrap.java) |
 
 **Additional exercises:** Completed on the EJET platform.
+
+## Day 5 — Java Arrays, Matrix Operations and Algorithms
+
+**Date:** 23 December 2026  
+**Exercises:** 8  
+**Source Code:** [day5](./day5/)
+
+### Programming Exercises
+
+| No. | Exercise | Description | Source Code |
+| --- | --- | --- | --- |
+| 15 | Spiral Clockwise 3x3 Warehouse Shelf Walk | Traverse a matrix in clockwise spiral order using boundary-based traversal. | [View Code](./day5/Spiral%20Clockwise%203x3%20Warehouse%20Shelf%20Walk.java) |
+| 16 | Grid 90-Degree Clockwise Floor Plan Rotator | Rotate a square matrix 90 degrees clockwise using transposition and row reversal. | [View Code](./day5/Grid%2090-Degree%20Clockwise%20Floor%20Plan%20Rotator.java) |
+| 17 | Terrain Map Saddle-Point Lookout Spotter | Find a matrix element that is minimum in its row and maximum in its column. | [View Code](./day5/Terrain%20Map%20Saddle-Point%20Lookout%20Spotter.java) |
+| 18 | Number Triangle Pascal Rows Builder | Generate Pascal's Triangle using values from the preceding row. | [View Code](./day5/Number%20Triangle%20Pascal%20Rows%20Builder.java) |
+| 19 | Daily Profit Best Unbroken Streak Total | Find the maximum contiguous subarray sum using Kadane's algorithm. | [View Code](./day5/Daily%20Profit%20Best%20Unbroken%20Streak%20Total.java) |
+| 20 | Grid Row-Zero Cleaner | Set matrix rows and columns to zero based on their original zero-valued elements. | [View Code](./day5/Grid%20Row-Zero%20Cleaner.java) |
+| 21 | Stock Price Single Buy-Then-Sell Best Profit | Calculate the maximum possible profit from a single buy-and-sell transaction. | [View Code](./day5/Stock%20Price%20Single%20Buy-Then-Sell%20Best%20Profit.java) |
+| 22 | Number Line Longest Consecutive Run Spotter | Find the longest consecutive integer sequence in an unsorted array. | [View Code](./day5/Number%20Line%20Longest%20Consecutive%20Run%20Spotter.java) |
